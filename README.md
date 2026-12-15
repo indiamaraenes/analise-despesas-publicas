@@ -1,36 +1,58 @@
-# Análise de Despesas
+# Análise de Despesas Públicas
 
-Este projeto realiza a análise de dados de despesas utilizando Python. O objetivo é entender a distribuição e os padrões de categorias de despesas, grupos e estados de uma base de dados fornecida.
+Este projeto realiza a análise de dados de despesas públicas utilizando Python. O objetivo é entender a distribuição das despesas, identificar padrões e tornar os dados mais acessíveis, com base em dados públicos de fontes como o Portal da Transparência.
 
-## Estrutura do Projeto
+## Estado atual do repositório
 
-- `data/`: Contém os dados originais no formato CSV ou Excel.
-- `notebooks/`: Contém o Jupyter Notebook com a análise de dados.
-- `scripts/`: Contém scripts Python para processamento e análise de dados.
-- `outputs/`: Contém os resultados gerados pela análise.
+No momento, o repositório contém apenas dois arquivos:
+
+- `README.md` — esta documentação.
+- `requirements.txt` — as dependências do ambiente Python.
+
+Ainda não há dados, notebooks ou scripts de análise no repositório. A estrutura abaixo é a estrutura planejada para o projeto, e não a estrutura atual.
+
+## Estrutura planejada
+
+- `data/`: dados originais no formato CSV ou Excel.
+- `notebooks/`: Jupyter Notebook com a análise de dados.
+- `scripts/`: scripts Python para processamento e análise de dados.
+- `outputs/`: resultados gerados pela análise.
 
 ## Dependências
 
+As principais bibliotecas usadas na análise são:
+
 - pandas
+- numpy
 - matplotlib
 - seaborn
 
-## Como Executar
+O arquivo `requirements.txt` traz a lista completa do ambiente, incluindo também Jupyter, Selenium, BeautifulSoup4, requests e openpyxl, entre outras.
 
-1. Clone este repositório para o seu computador.
+## Como executar
+
+1. Clone este repositório para o seu computador:
+
+```bash
+git clone https://github.com/indiamaraenes/analise-despesas-publicas.git
+```
+
 2. Instale as dependências:
-    ```bash
-    pip install -r requirements.txt
-    ```
+
+```bash
+pip install -r requirements.txt
+```
+
 3. Execute o Jupyter Notebook para visualizar as análises:
-    ```bash
-    jupyter notebook
-    ```
-4. Execute o script Python para pré-processamento de dados:
-    ```bash
-    python scripts/preprocessamento.py
-    ```
+
+```bash
+jupyter notebook
+```
+
+## Fontes de dados
+
+Os dados analisados neste projeto vêm de fontes públicas, como o Portal da Transparência.
 
 ## Licença
 
-Este projeto é licenciado sob a MIT License - veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+Este projeto é licenciado sob a licença MIT.
